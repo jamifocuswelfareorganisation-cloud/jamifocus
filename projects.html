@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Jamifocus Welfare Organization</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f4f6f5;}
+
+/* HEADER */
+header{
+background:#0a3d2c;
+color:white;
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo a{
+display:flex;
+align-items:center;
+text-decoration:none;
+color:white;
+font-weight:700;
+font-size:20px;
+}
+.logo img{height:35px;margin-right:8px;}
+nav ul{list-style:none;display:flex;gap:20px;}
+nav ul li a{color:white;text-decoration:none;}
+nav ul li a.active{
+background:#ffc107;
+color:black;
+padding:6px 14px;
+border-radius:20px;
+}
+
+/* SLIDESHOW */
+.slideshow{
+position:relative;
+height:350px;
+overflow:hidden;
+}
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+opacity:0;
+transition:opacity 1s ease-in-out;
+}
+.slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+.active-slide{opacity:1;}
+
+/* PAGE TITLE */
+.page-title{text-align:center;padding:40px;}
+.page-title h1{color:#0a3d2c;margin-bottom:10px;}
+
+/* FILTER BUTTONS */
+.filters{text-align:center;margin-bottom:30px;}
+.filters button{
+background:#0a3d2c;
+color:white;
+border:none;
+padding:8px 16px;
+margin:5px;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+.filters button:hover{background:#ffc107;color:black;}
+
+/* PROJECT GRID */
+.projects{
+padding:20px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+.project-card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+transition:0.4s;
+opacity:0;
+transform:translateY(20px);
+}
+.project-card.show{
+opacity:1;
+transform:translateY(0);
+}
+.project-card img{
+width:100%;
+border-radius:8px;
+cursor:pointer;
+}
+.project-card h3{margin:10px 0;color:#0a3d2c;}
+.project-card button{
+background:#ffc107;
+border:none;
+padding:6px 14px;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* LIGHTBOX */
+.lightbox{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+}
+.lightbox img{
+max-width:80%;
+max-height:80%;
+border-radius:10px;
+}
+
+/* MODAL */
+.modal{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:30px;
+width:90%;
+max-width:500px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+.modal h2{color:#0a3d2c;margin-bottom:10px;}
+.close-btn{
+background:red;
+color:white;
+border:none;
+padding:5px 10px;
+float:right;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* FOOTER */
+footer{
+background:#06261b;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">
+    <a href="index.html" style="display:flex; align-items:center; text-decoration:none; color:white; font-weight:700; font-size:20px;">
+        <img src="images/logo/jamifocus logo.jpg" alt="Jamifocus Logo" style="height:35px; margin-right:8px;">
+        JAMIFOCUS
+    </a>
+</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Payments</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="#">Login</a></li>
+            <li><a href="#" class="btn">Donate</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- SLIDESHOW -->
+<div class="slideshow">
+<div class="slide active-slide">
+<img src="https://scontent-mba2-1.xx.fbcdn.net/v/t39.30808-6/571775419_122148878318832616_1137048778058249372_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFnhZ7kQlVMbSb05qUebE7c7Ht5Z48RDtPse3lnjxEO0_13W0Ytq-b9y1s0OEdCU3BHm2mEV4-9-BDyqbhzk_oL&_nc_ohc=DMU_OiHx2mkQ7kNvwEpSXY-&_nc_oc=AdnSK1yppmvRXt5j48Z6ndVW1BOu_n-PZ4YDAVBIhI8WiftS86f9dtqTHGObdS8Pfr8&_nc_zt=23&_nc_ht=scontent-mba2-1.xx&_nc_gid=z54Br74fOjxO7lTfDaSZAg&oh=00_AfvV6YvITHCFv_6UlmkGCvTSzyD2VCnplQAbsFmC_Y5ZXA&oe=699789B7">
+</div>
+<div class="slide">
+<img src="https://scontent-mba2-1.xx.fbcdn.net/v/t39.30808-6/570995974_122148885812832616_1142379440307653933_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGe0mwidaxtfqey8-lO0PHjd08FlxIhjVl3TwWXEiGNWUoM9kaqr7CYqdGezJ1Ti5ZNLssPVQbItjzArIrgoRed&_nc_ohc=HkY874z4tAYQ7kNvwE6H2H8&_nc_oc=AdmA5uJ0bzD6Z1RYXMeqfzpXaZRYpG-BKXqsGwcMcznHl1-OlVTVjViwWD8W0OFGwMQ&_nc_zt=23&_nc_ht=scontent-mba2-1.xx&_nc_gid=YMLD5y1BA5eZ1sDwmwV5tw&oh=00_AfurUEgYCeIIkpJ3MRS-gkyAFPf8MP9K-OuqmI4PFVjE5w&oe=6997946D">
+</div>
+<div class="slide">
+<img src="https://scontent-mba2-1.xx.fbcdn.net/v/t39.30808-6/619007566_122161498262832616_3294757604347469902_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHQwDvGT8DsEDEmYkE75mfeqscCNc8uwNeqxwI1zy7A11g7_D4xG_yT8Q6Hj2K2mmuP38g0VZ3G3fdoxuU37jjP&_nc_ohc=c8hJ2FeWaU0Q7kNvwGmPmKY&_nc_oc=AdnPh-QSZMrAljwALXC4NjniSxeQVKdFGJeml3i-urxySW5XoolWAb8P3qNj4ZgDKD0&_nc_zt=23&_nc_ht=scontent-mba2-1.xx&_nc_gid=3fKiQcBjTW6ZgQ3LqaEc4w&oh=00_AfvzTO7TRCynYzIMB5vFb3lAHuzogFC04VJOUyXMSisioA&oe=699786E3">
+</div>
+</div>
+
+<!-- TITLE -->
+<div class="page-title">
+<h1>Our Projects</h1>
+<p>Transforming communities through sustainable initiatives.</p>
+</div>
+
+<!-- FILTERS -->
+<div class="filters">
+<button onclick="filterProjects('all')">All</button>
+<button onclick="filterProjects('education')">Education</button>
+<button onclick="filterProjects('welfare')">Welfare</button>
+<button onclick="filterProjects('economic')">Economic</button>
+</div>
+
+<!-- PROJECTS -->
+<div class="projects">
+
+<div class="project-card education">
+<img src="https://scontent-mba2-1.xx.fbcdn.net/v/t39.30808-6/619007566_122161498262832616_3294757604347469902_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHQwDvGT8DsEDEmYkE75mfeqscCNc8uwNeqxwI1zy7A11g7_D4xG_yT8Q6Hj2K2mmuP38g0VZ3G3fdoxuU37jjP&_nc_ohc=c8hJ2FeWaU0Q7kNvwGmPmKY&_nc_oc=AdnPh-QSZMrAljwALXC4NjniSxeQVKdFGJeml3i-urxySW5XoolWAb8P3qNj4ZgDKD0&_nc_zt=23&_nc_ht=scontent-mba2-1.xx&_nc_gid=3fKiQcBjTW6ZgQ3LqaEc4w&oh=00_AfvzTO7TRCynYzIMB5vFb3lAHuzogFC04VJOUyXMSisioA&oe=699786E3" onclick="openLightbox(this.src)">
+<h3>Education Support</h3>
+<p>School fee sponsorship and mentorship.</p>
+<button onclick="openModal('Education Support','Detailed information about education support initiatives.')">View Full Project</button>
+</div>
+
+<div class="project-card welfare">
+<img src="https://scontent-mba2-1.xx.fbcdn.net/v/t39.30808-6/571775419_122148878318832616_1137048778058249372_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFnhZ7kQlVMbSb05qUebE7c7Ht5Z48RDtPse3lnjxEO0_13W0Ytq-b9y1s0OEdCU3BHm2mEV4-9-BDyqbhzk_oL&_nc_ohc=DMU_OiHx2mkQ7kNvwEpSXY-&_nc_oc=AdnSK1yppmvRXt5j48Z6ndVW1BOu_n-PZ4YDAVBIhI8WiftS86f9dtqTHGObdS8Pfr8&_nc_zt=23&_nc_ht=scontent-mba2-1.xx&_nc_gid=z54Br74fOjxO7lTfDaSZAg&oh=00_AfvV6YvITHCFv_6UlmkGCvTSzyD2VCnplQAbsFmC_Y5ZXA&oe=699789B7" onclick="openLightbox(this.src)">
+<h3>Community Welfare</h3>
+<p>Supporting families in need.</p>
+<button onclick="openModal('Community Welfare','We have paid school fees to about 10 learner sfrom kugipimo village kura west ,migori county.')">View Full Project</button>
+</div>
+
+<div class="project-card economic">
+<img src="https://scontent-mba2-1.xx.fbcdn.net/v/t39.30808-6/571169656_122148878258832616_6916868093439339799_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFh7-o7-3ja-_RURaxkHch6SbviiKA99ipJu-KIoD32KoTNJsVi7CMu5njSWb6Yw-sjglDZPG3fGigXqsvCv1Tp&_nc_ohc=bKoDvQkyRM0Q7kNvwEH95c2&_nc_oc=Adnq3bzJVDmCmGNqM2xXm9qgH66fM_bGCsH53eaE1xbastNnhT_sINxk54peh3XlM80&_nc_zt=23&_nc_ht=scontent-mba2-1.xx&_nc_gid=rXh-j_5dvTDIgAXYTySxsQ&oh=00_AftUHK_XYOAmYwBvonT4ptj64OSvm08OsB5vOEXNCKOOyg&oe=69977B53" onclick="openLightbox(this.src)">
+<h3>Savings Program</h3>
+<p>Empowering members financially.</p>
+<button onclick="openModal('Savings Program','Full details of economic empowerment program.')">View Full Project</button>
+</div>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" onclick="closeLightbox()">
+<img id="lightbox-img">
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="projectModal">
+<button class="close-btn" onclick="closeModal()">X</button>
+<h2 id="modalTitle"></h2>
+<p id="modalContent"></p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+ </div>
+
+    <div class="bottom">
+    <a href="index.html" style="color:#ffc107; text-decoration:none; font-weight:600;">
+        <img src="images/logo/jamifocus logo.jpg" alt="Jamifocus Logo" style="height:25px; vertical-align:middle; margin-right:8px;">
+        JAMIFOCUS
+    </a>
+    © 2026 Jamifocus Welfare Organization. All Rights Reserved.
+</div>
+</footer>
+
+<script>
+
+/* SLIDESHOW */
+let slides=document.querySelectorAll(".slide");
+let index=0;
+setInterval(()=>{
+slides[index].classList.remove("active-slide");
+index=(index+1)%slides.length;
+slides[index].classList.add("active-slide");
+},4000);
+
+/* FILTER */
+function filterProjects(category){
+let cards=document.querySelectorAll(".project-card");
+cards.forEach(card=>{
+card.style.display="none";
+if(category==="all"||card.classList.contains(category)){
+card.style.display="block";
+setTimeout(()=>card.classList.add("show"),100);
+}
+});
+}
+
+/* LIGHTBOX */
+function openLightbox(src){
+document.getElementById("lightbox-img").src=src;
+document.querySelector(".lightbox").style.display="flex";
+}
+function closeLightbox(){
+document.querySelector(".lightbox").style.display="none";
+}
+
+/* MODAL */
+function openModal(title,content){
+document.getElementById("modalTitle").innerText=title;
+document.getElementById("modalContent").innerText=content;
+document.getElementById("projectModal").style.display="block";
+}
+function closeModal(){
+document.getElementById("projectModal").style.display="none";
+}
+
+/* Animate on Load */
+window.onload=()=>{
+document.querySelectorAll(".project-card").forEach((card,i)=>{
+setTimeout(()=>card.classList.add("show"),i*200);
+});
+}
+
+</script>
+
+</body>
+</html>

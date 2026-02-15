@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | Jamifocus Welfare Organization</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f6f5;
+}
+
+/* HEADER */
+header{
+    background:#0a3d2c;
+    color:white;
+    padding:15px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo a{
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+    color:white;
+    font-weight:700;
+    font-size:20px;
+}
+
+.logo img{
+    height:35px;
+    margin-right:8px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a.active{
+    background:#ffc107;
+    color:black;
+    padding:6px 14px;
+    border-radius:20px;
+}
+
+/* PAGE TITLE */
+.page-title{
+    text-align:center;
+    padding:60px 10% 30px;
+}
+
+.page-title h1{
+    color:#0a3d2c;
+    margin-bottom:10px;
+}
+
+/* SERVICES GRID */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    padding:40px 10%;
+}
+
+/* SERVICE CARD */
+.service-card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.service-card h3{
+    color:#0a3d2c;
+    margin-bottom:15px;
+    cursor:pointer;
+}
+
+/* SUB TABS */
+.sub-service{
+    border:1px solid #ddd;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.sub-service:hover{
+    background:#f9f9f9;
+}
+
+.sub-content{
+    display:none;
+    padding:10px 0;
+    font-size:14px;
+    color:#555;
+}
+
+.active-content{
+    display:block;
+}
+
+/* FOOTER */
+footer{
+    background:#06261b;
+    color:white;
+    padding:30px;
+    text-align:center;
+    margin-top:50px;
+}
+
+footer a{
+    color:#ffc107;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+     <div class="logo">
+    <a href="index.html" style="display:flex; align-items:center; text-decoration:none; color:white; font-weight:700; font-size:20px;">
+        <img src="images/logo/jamifocus logo.jpg" alt="Jamifocus Logo" style="height:35px; margin-right:8px;">
+        JAMIFOCUS
+    </a>
+</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Payments</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html"class="active">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="#">Login</a></li>
+            <li><a href="#" class="btn">Donate</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- PAGE TITLE -->
+<section class="page-title">
+    <h1>Our Services</h1>
+    <p>Comprehensive programs designed to empower community members across education, economic and social welfare sectors.</p>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+
+    <!-- EDUCATION -->
+    <div class="service-card">
+        <h3 onclick="toggleService(this)">Education Support</h3>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            School Fee Payment Plan
+            <div class="sub-content">
+                Flexible “Lipa Mdogo Mdogo” program where members contribute gradually from <b>Ksh.50</b> as we pay school directly to the instituition.
+            </div>
+        </div>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            Scholarships
+            <div class="sub-content">
+                Support for bright and needy students in primary, secondary and tertiary institutions.
+            </div>
+        </div>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            Talent Growth & Mentorship
+            <div class="sub-content">
+                Mentorship programs and skills training to nurture young talents.
+            </div>
+        </div>
+    </div>
+
+    <!-- ECONOMIC -->
+    <div class="service-card">
+        <h3 onclick="toggleService(this)">Economic Empowerment</h3>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            Savings Program
+            <div class="sub-content">
+                Weekly and monthly savings plans helping members build financial discipline.
+            </div>
+        </div>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            Loan Services
+            <div class="sub-content">
+                Affordable short-term loans for emergencies and business growth.<br>At low interest loans and affordable savings from <b>Ksh 50</b>            </div>
+        </div>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            Merry-Go-Round (Chama)
+            <div class="sub-content">
+                Group savings rotation program supporting members’ financial goals.
+            </div>
+        </div>
+    </div>
+
+    <!-- SOCIAL WELFARE -->
+    <div class="service-card">
+        <h3 onclick="toggleService(this)">Social Welfare</h3>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            Medical Support
+            <div class="sub-content">
+                Emergency medical assistance for registered members.
+            </div>
+        </div>
+
+        <div class="sub-service" onclick="toggleSub(this)">
+            Farewell Support
+            <div class="sub-content">
+                Financial and emotional support during bereavement. <b><h4><br>We Cater For:</h4></b> <br>Mortuary bill payment for two weeks<br>Dressing of the body <br>Coffin <br>2 Tents <br>200 chairs and <br>Inkind envelop.
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="bottom">
+    <a href="index.html" style="color:#ffc107; text-decoration:none; font-weight:600;">
+        <img src="images/logo/jamifocus logo.jpg" alt="Jamifocus Logo" style="height:25px; vertical-align:middle; margin-right:8px;">
+        JAMIFOCUS
+    </a>
+    © 2026 Jamifocus Welfare Organization. All Rights Reserved.
+</div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function toggleSub(element) {
+    let content = element.querySelector(".sub-content");
+    content.classList.toggle("active-content");
+}
+
+function toggleService(element){
+    alert("Click the sub-programs below to view more details.");
+}
+</script>
+
+</body>
+</html>
